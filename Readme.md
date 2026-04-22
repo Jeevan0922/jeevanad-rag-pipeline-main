@@ -1,5 +1,7 @@
 # RAG Pipeline using Locally Hosted LLM with Ollama
 
+> Built by **Jeevan AD**
+
 A Retrieval-Augmented Generation (RAG) pipeline that enhances LLM responses by retrieving relevant context from your own documents — running entirely locally using [Ollama](https://github.com/ollama/ollama) and [LangChain](https://python.langchain.com/).
 
 <div style="text-align: center;">
@@ -97,6 +99,10 @@ Example questions:
 
 Out-of-scope (returns "I don't know"):
 - `What ingredients do I need to bake a chocolate cake?`
+
+## License
+
+MIT © [Jeevan AD](https://github.com/<your-username>)
 
 ## References
 
